@@ -1,0 +1,5 @@
+{
+  "name": "web-fsd",
+  "version": "1.0.0",
+  "description": "Cria e configura projetos web utilizando a arquitetura Feature-Sliced Design (FSD) e injeta uma sandbox local de IA para gerenciar o pipeline de desenvolvimento como uma extensão local."
+}
